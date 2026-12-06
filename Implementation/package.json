@@ -1,0 +1,11 @@
+{
+  "name": "hydrate-your-plant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plant Care Companion - Weather-adaptive watering scheduler using Mamdani fuzzy inference",
+  "scripts": {
+    "client:dev": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "test:fuzzy": "PYTHONPATH=backend pytest backend/tests"
+  }
+}
